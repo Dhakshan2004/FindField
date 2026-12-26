@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --color-positive: #10b981;
+  --color-on-positive: #06281e;
+  --color-positive-soft: #d1fae5;
+  --color-neutral-sentiment: #64748b;
+  --color-on-neutral-sentiment: #ffffff;
+  --color-neutral-soft: #e2e8f0;
+  --color-negative: #ef4444;
+  --color-on-negative: #1c1c1c;
+  --color-negative-soft: #fee2e2;
+  --color-warning-amber: #f59e0b;
+  --color-on-warning-amber: #2e1a00;
+  --color-warning-soft: #fef3c7;
+
+  --color-light-primary: #004ac6;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #2563eb;
+  --color-light-on-primary-container: #eeefff;
+  --color-light-secondary: #712ae2;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #8a4cfc;
+  --color-light-on-secondary-container: #fffbff;
+  --color-light-tertiary: #943700;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #bc4800;
+  --color-light-on-tertiary-container: #ffede6;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #f8f9ff;
+  --color-light-on-background: #0b1c30;
+  --color-light-surface: #f8f9ff;
+  --color-light-surface-dim: #cbdbf5;
+  --color-light-surface-bright: #f8f9ff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #eff4ff;
+  --color-light-surface-container: #e5eeff;
+  --color-light-surface-container-high: #dce9ff;
+  --color-light-surface-container-highest: #d3e4fe;
+  --color-light-on-surface: #0b1c30;
+  --color-light-surface-variant: #dfe1f4;
+  --color-light-on-surface-variant: #434655;
+  --color-light-outline: #737686;
+  --color-light-outline-variant: #c3c6d7;
+  --color-light-inverse-surface: #213145;
+  --color-light-inverse-on-surface: #eaf1ff;
+  --color-light-inverse-primary: #b4c5ff;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-headline: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-title: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-body: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-label: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 3rem;
+  --text-display-lg--letter-spacing: -0.03em;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 1.75rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.015em;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 2rem;
+  --text-headline-lg-mobile--letter-spacing: -0.012em;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--letter-spacing: -0.01em;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.625rem;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 0.9375rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 0.9375rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.375rem;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.8125rem;
+  --text-label-lg--line-height: 1.125rem;
+  --text-label-lg--letter-spacing: 0.006em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.012em;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--font-weight: 500;
+}
+
+.studio-glass {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88) 0%, rgba(248, 249, 255, 0.74) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.studio-mesh {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.22), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(138, 76, 252, 0.24), transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(180, 197, 255, 0.35), transparent 50%),
+    linear-gradient(135deg, #e8eeff 0%, #f6f8ff 50%, #f0eaff 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="range"].studio-slider {
+  accent-color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  header,
+  .no-print {
+    display: none !important;
+  }
+}

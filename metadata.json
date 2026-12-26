@@ -1,0 +1,6 @@
+{
+  "name": "FindField — Modern Studio",
+  "description": "Multimodal sentiment analysis studio for text, voice prosody, and facial expression fusion with synchronized timelines and executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

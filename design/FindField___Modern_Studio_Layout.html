@@ -1,0 +1,920 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FindField — Modern Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="69755a75890afb7d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'positive': '#10B981',
+        'on-positive': '#06281E',
+        'positive-soft': '#D1FAE5',
+        'neutral-sentiment': '#64748B',
+        'on-neutral-sentiment': '#FFFFFF',
+        'neutral-soft': '#E2E8F0',
+        'negative': '#EF4444',
+        'on-negative': '#1C1C1C',
+        'negative-soft': '#FEE2E2',
+        'warning-amber': '#F59E0B',
+        'on-warning-amber': '#2E1A00',
+        'warning-soft': '#FEF3C7',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .studio-glass {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.88) 0%, rgba(248, 249, 255, 0.74) 100%);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+    .studio-mesh {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.22), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(138, 76, 252, 0.24), transparent 38%),
+        radial-gradient(circle at 50% 90%, rgba(180, 197, 255, 0.35), transparent 50%),
+        linear-gradient(135deg, #E8EEFF 0%, #F6F8FF 50%, #F0EAFF 100%);
+    }
+  </style>
+</head>
+<body class="font-body text-light-on-surface studio-mesh min-h-screen antialiased">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Floating Modern Top Navigation Dock -->
+    <header class="sticky top-0 z-30 px-gutter-md lg:px-gutter-xl pt-gutter-md pb-gutter-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md py-gutter-sm rounded-full studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-wrap items-center justify-between gap-gutter-sm">
+        <!-- Brand -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-gradient-to-br from-light-primary via-light-primary-container to-light-secondary flex items-center justify-center text-light-on-primary shadow-md shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">graphic_eq</span>
+          </div>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">FindField</span>
+        </div>
+
+        <!-- Centered Pill Navigation -->
+        <nav aria-label="Studio Navigation" class="flex flex-wrap items-center gap-gutter-xs p-1 rounded-full bg-light-surface-container-low/90 border border-light-outline-variant/40">
+          <button type="button" data-nav="overview" class="nav-pill px-gutter-md py-1.5 rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+          </button>
+          <button type="button" data-nav="text" class="nav-pill px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Text Lab</span>
+          </button>
+          <button type="button" data-nav="voice" class="nav-pill px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Voice Lab</span>
+          </button>
+          <button type="button" data-nav="video" class="nav-pill px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Video Lab</span>
+          </button>
+          <button type="button" data-nav="history" class="nav-pill px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">History</span>
+          </button>
+        </nav>
+
+        <!-- Global Quick Actions -->
+        <div class="flex items-center gap-gutter-xs">
+          <button id="run-demo-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Demo</span>
+          </button>
+          <button id="new-analysis-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-md hover:opacity-95 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">New</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Async Processing Progress Banner -->
+    <div id="processing-banner" class="hidden max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl mt-gutter-sm">
+      <div class="p-gutter-md rounded-lg studio-glass border border-light-primary/30 shadow-md">
+        <div class="flex items-center justify-between gap-gutter-md mb-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary animate-spin" aria-hidden="true">sync</span>
+            <span id="processing-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Running multimodal fusion...</span>
+          </div>
+          <span id="processing-pct" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">0%</span>
+        </div>
+        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+          <div id="processing-bar" class="h-full rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container transition-all duration-state-change" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Centered Studio Canvas -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- VIEW 1: MODERN STUDIO OVERVIEW -->
+      <section id="view-overview" class="view-panel flex flex-col gap-gutter-lg">
+        <!-- Row 1: Asymmetric Split Stage (Quick Studio Input + Vibrant Gradient Fusion Card) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Left Stage: Quick Studio Command & Sarcasm Alert (7 cols) -->
+          <article data-component-id="card-studio-stage" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-primary font-label text-label-sm">Session #FF-204</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-amber font-label text-label-sm tabular-nums">Sarcasm Alert · 00:18</span>
+                </div>
+                <button id="jump-mismatch-btn" type="button" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:underline">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+                  <span>Jump to 00:18</span>
+                </button>
+              </div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Customer Onboarding Review
+              </h1>
+              <p id="mismatch-explanation" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+                Text reads positive (&#34;Oh, fantastic, another 45-minute setup!&#34;), while vocal pitch drops flat (-18%) and facial cues register Frustrated/Angry (82%).
+              </p>
+            </div>
+
+            <!-- Quick Inline Analyzer Bar -->
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest/90 border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Quick Studio Test</span>
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <button type="button" data-quick-preset="sarcastic" class="quick-preset-btn px-2.5 py-1 rounded-full bg-warning-soft text-on-warning-amber font-label text-label-sm">Sarcastic</button>
+                  <button type="button" data-quick-preset="glowing" class="quick-preset-btn px-2.5 py-1 rounded-full bg-positive-soft text-on-positive font-label text-label-sm">Glowing</button>
+                  <button type="button" data-quick-preset="angry" class="quick-preset-btn px-2.5 py-1 rounded-full bg-negative-soft text-on-negative font-label text-label-sm">Angry</button>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-gutter-sm">
+                <input id="quick-text-input" type="text" value="Oh, fantastic, another 45-minute CSV setup step!" class="flex-1 rounded-full border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary" aria-label="Quick sentiment text input">
+                <button id="quick-analyze-btn" type="button" class="shrink-0 inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-md hover:opacity-95">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Analyze</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Stage: Vibrant Blue-to-Purple Gradient Fusion Card (5 cols) -->
+          <article data-component-id="card-fusion-gradient" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 p-gutter-lg rounded-xl bg-gradient-to-br from-light-primary via-light-primary-container to-light-secondary text-light-on-primary shadow-xl flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Weighted Fusion Score</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Live multimodal calibration</p>
+              </div>
+              <span id="fusion-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm shrink-0">Positive</span>
+            </header>
+
+            <div class="flex flex-col sm:flex-row items-center gap-gutter-lg">
+              <!-- Circular Gauge -->
+              <div class="relative w-32 h-32 shrink-0 flex items-center justify-center">
+                <svg viewBox="0 0 120 120" class="w-full h-full -rotate-90" aria-hidden="true">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="10"></circle>
+                  <circle id="fusion-gauge-arc" cx="60" cy="60" r="50" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="110"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                  <span id="fusion-score-value" data-design-text-token="headline-lg" class="font-headline text-headline-lg tabular-nums">+0.34</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Polarity</span>
+                </div>
+              </div>
+
+              <!-- Modality Subscores -->
+              <div class="flex-1 w-full flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-md text-light-on-primary-container">Text</span>
+                  <span id="subscore-text" class="font-mono text-mono-md tabular-nums">+0.68</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-md text-light-on-primary-container">Voice</span>
+                  <span id="subscore-voice" class="font-mono text-mono-md tabular-nums">+0.18</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-md text-light-on-primary-container">Video</span>
+                  <span id="subscore-video" class="font-mono text-mono-md tabular-nums">+0.05</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Weight Sliders -->
+            <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-surface-container-lowest/25">
+              <div class="flex items-center gap-gutter-sm">
+                <label for="weight-text" class="w-12 font-label text-label-sm text-light-on-primary-container">Text</label>
+                <input id="weight-text" type="range" min="0" max="100" value="40" class="flex-1 accent-light-surface-container-lowest cursor-pointer">
+                <span id="weight-text-val" class="w-10 text-right font-mono text-label-sm tabular-nums">40%</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <label for="weight-voice" class="w-12 font-label text-label-sm text-light-on-primary-container">Voice</label>
+                <input id="weight-voice" type="range" min="0" max="100" value="30" class="flex-1 accent-light-surface-container-lowest cursor-pointer">
+                <span id="weight-voice-val" class="w-10 text-right font-mono text-label-sm tabular-nums">30%</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <label for="weight-video" class="w-12 font-label text-label-sm text-light-on-primary-container">Video</label>
+                <input id="weight-video" type="range" min="0" max="100" value="30" class="flex-1 accent-light-surface-container-lowest cursor-pointer">
+                <span id="weight-video-val" class="w-10 text-right font-mono text-label-sm tabular-nums">30%</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 2: 6-Emotion Breakdown + Synchronized Timeline -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <article data-component-id="card-emotions" data-component-type="card" data-component-variant="elevated" class="lg:col-span-4 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Emotion Breakdown</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">6-axis affective distribution</p>
+            </header>
+            <div id="emotion-bars" class="flex-1 flex flex-col justify-center gap-gutter-sm"></div>
+          </article>
+
+          <article data-component-id="card-timeline" data-component-type="card" data-component-variant="elevated" class="lg:col-span-8 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Synchronized Timeline</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Click any point to seek &amp; highlight transcript</p>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>Text</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-positive"></span>Voice</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>Video</span>
+              </div>
+            </header>
+
+            <div class="w-full overflow-x-auto">
+              <svg id="timeline-svg" viewBox="0 0 800 210" class="w-full min-w-[520px] h-52 select-none" role="img" aria-label="Multimodal sentiment timeline chart">
+                <defs>
+                  <linearGradient id="areaBlue" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"></stop>
+                    <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0"></stop>
+                  </linearGradient>
+                  <linearGradient id="areaPurple" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8A4CFC" stop-opacity="0.22"></stop>
+                    <stop offset="100%" stop-color="#8A4CFC" stop-opacity="0.0"></stop>
+                  </linearGradient>
+                </defs>
+                <line x1="48" y1="30" x2="770" y2="30" stroke="#C3C6D7" stroke-dasharray="4 4" stroke-width="1"></line>
+                <line x1="48" y1="100" x2="770" y2="100" stroke="#737686" stroke-width="1"></line>
+                <line x1="48" y1="170" x2="770" y2="170" stroke="#C3C6D7" stroke-dasharray="4 4" stroke-width="1"></line>
+                <text x="8" y="34" fill="#434655" font-size="11" font-family="Source Code Pro">+1.0</text>
+                <text x="8" y="104" fill="#434655" font-size="11" font-family="Source Code Pro"> 0.0</text>
+                <text x="8" y="174" fill="#434655" font-size="11" font-family="Source Code Pro">-1.0</text>
+                <rect x="330" y="20" width="120" height="160" rx="8" fill="#FEF3C7" opacity="0.6"></rect>
+                <g id="timeline-paths"></g>
+                <g id="timeline-points"></g>
+              </svg>
+            </div>
+
+            <div id="timeline-transcript" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm"></div>
+          </article>
+        </div>
+
+        <!-- Row 3: Horizontal Executive Summary Strip -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="p-gutter-md rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-lg flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Overall Verdict</span>
+            <p id="summary-verdict" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">Cautiously positive: strong praise for UI speed, tempered by setup friction.</p>
+          </div>
+          <div class="p-gutter-md rounded-xl bg-positive-soft/80 border border-positive/30 shadow-lg flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-positive">Top Positive Moment (00:08)</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-positive text-pretty">Genuine smile &amp; energetic vocal pitch describing dashboard speed.</p>
+          </div>
+          <div class="p-gutter-md rounded-xl bg-negative-soft/80 border border-negative/30 shadow-lg flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-negative">Top Negative Moment (00:22)</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-negative text-pretty">Sarcastic remark about CSV export time paired with brow furrow.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: TEXT LAB -->
+      <section id="view-text" class="view-panel hidden flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <article class="lg:col-span-6 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Text Sentiment Analyzer</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Paste copy, drop a .txt/.csv file, or load a preset</p>
+            </header>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <button type="button" data-preset="sarcastic" class="preset-btn px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-amber font-label text-label-sm">Sarcastic Review</button>
+              <button type="button" data-preset="glowing" class="preset-btn px-gutter-sm py-gutter-xs rounded-full bg-positive-soft text-on-positive font-label text-label-sm">Glowing Feedback</button>
+              <button type="button" data-preset="angry" class="preset-btn px-gutter-sm py-gutter-xs rounded-full bg-negative-soft text-on-negative font-label text-label-sm">Angry Support Ticket</button>
+            </div>
+            <textarea id="text-input" rows="5" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest/90 p-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">The interface looks gorgeous and loads super fast, though the pricing tier is a bit steep for solo creators. Oh, and waiting 45 minutes for CSV export was just delightful.</textarea>
+            <label for="text-file-upload" class="p-gutter-md rounded-md border-2 border-dashed border-light-outline-variant bg-light-surface-container-low/60 hover:border-light-primary cursor-pointer flex items-center justify-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">upload_file</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">Drop .txt or .csv batch file here, or click to browse</span>
+              <input id="text-file-upload" type="file" accept=".txt,.csv" class="hidden">
+            </label>
+            <div class="flex justify-end">
+              <button id="analyze-text-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">psychology</span>
+                <span class="font-label text-label-lg">Analyze Text</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="lg:col-span-6 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Phrase &amp; Aspect Analysis</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Inline polarity highlights &amp; confidence</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span id="text-polarity-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-positive-soft text-on-positive font-mono text-mono-md tabular-nums">+0.28</span>
+                <span id="text-confidence-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums">91% conf</span>
+              </div>
+            </header>
+            <div id="text-highlighted-output" class="p-gutter-md rounded-md bg-light-surface-container-lowest/85 border border-light-outline-variant/40 font-body text-body-md leading-relaxed text-light-on-surface"></div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface">Aspect Breakdown</h3>
+              <div id="aspect-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- VIEW 3: VOICE LAB -->
+      <section id="view-voice" class="view-panel hidden flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <article class="lg:col-span-5 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header>
+              <h2 class="font-title text-title-lg text-light-on-surface">Voice &amp; Prosody Lab</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Record live microphone audio or upload .mp3 / .wav</p>
+            </header>
+            <div class="p-gutter-md rounded-md bg-gradient-to-br from-light-primary/10 via-light-surface-container-low to-light-secondary/15 border border-light-outline-variant/40 flex flex-col items-center gap-gutter-md">
+              <div id="waveform-bars" class="w-full h-24 flex items-center justify-center gap-1"></div>
+              <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+                <button id="record-mic-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+                  <span id="record-mic-label" class="font-label text-label-lg">Start Recording</span>
+                </button>
+                <label for="audio-file-upload" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface cursor-pointer">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">audio_file</span>
+                  <span class="font-label text-label-lg">Upload .mp3/.wav</span>
+                  <input id="audio-file-upload" type="file" accept=".mp3,.wav,audio/*" class="hidden">
+                </label>
+              </div>
+              <p id="mic-status" class="font-label text-label-sm text-light-on-surface-variant">Ready for MediaRecorder capture</p>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low"><span class="font-label text-label-sm text-light-on-surface-variant block">Mean Pitch</span><span class="font-title text-title-lg text-light-primary tabular-nums">168 Hz</span></div>
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low"><span class="font-label text-label-sm text-light-on-surface-variant block">Vocal Energy</span><span class="font-title text-title-lg text-light-secondary tabular-nums">-14.2 dB</span></div>
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low"><span class="font-label text-label-sm text-light-on-surface-variant block">Speaking Rate</span><span class="font-title text-title-lg text-light-on-surface tabular-nums">142 WPM</span></div>
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low"><span class="font-label text-label-sm text-light-on-surface-variant block">Pause Frequency</span><span class="font-title text-title-lg text-on-warning-amber tabular-nums">4.2 / min</span></div>
+            </div>
+          </article>
+
+          <article class="lg:col-span-7 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header>
+              <h2 class="font-title text-title-lg text-light-on-surface">Timestamped Vocal Transcript</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Prosody tags aligned to spoken segments</p>
+            </header>
+            <div id="voice-transcript-list" class="flex flex-col gap-gutter-sm"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- VIEW 4: VIDEO LAB -->
+      <section id="view-video" class="view-panel hidden flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <article class="lg:col-span-7 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-title text-title-lg text-light-on-surface">Video &amp; Facial Expression Lab</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Upload .mp4/.webm or toggle live webcam stream</p>
+              </div>
+              <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                <input id="bbox-toggle" type="checkbox" checked class="rounded text-light-secondary focus:ring-light-secondary">
+                <span class="font-label text-label-lg text-light-on-surface">Facial Overlay</span>
+              </label>
+            </header>
+            <div class="relative w-full aspect-video rounded-md overflow-hidden bg-gradient-to-br from-light-primary via-light-primary-container to-light-secondary flex items-center justify-center">
+              <div class="w-full h-full flex flex-col items-center justify-center text-light-on-primary p-gutter-lg text-center">
+                <span class="material-symbols-outlined text-display-lg opacity-80 mb-gutter-xs" aria-hidden="true">face</span>
+                <span class="font-title text-title-md">Sample Subject: Onboarding Interview</span>
+                <span id="video-time-display" class="font-mono text-mono-md opacity-80 tabular-nums mt-gutter-xs">00:18 / 00:45</span>
+              </div>
+              <div id="facial-bbox" class="absolute w-40 h-44 border-2 border-light-surface-container-lowest rounded-md pointer-events-none flex flex-col justify-between p-gutter-xs" style="top: 22%; left: 36%;">
+                <span id="bbox-emotion-label" class="font-label text-label-sm px-gutter-xs py-0.5 rounded bg-light-secondary text-light-on-secondary self-start tabular-nums">Surprised · 74%</span>
+                <span class="font-label text-label-sm px-gutter-xs py-0.5 rounded bg-light-on-surface/75 text-light-surface self-end tabular-nums">AU4 + AU12</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <label for="video-file-upload" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">video_file</span>
+                <span class="font-label text-label-lg">Upload .mp4/.webm</span>
+                <input id="video-file-upload" type="file" accept=".mp4,.webm,video/*" class="hidden">
+              </label>
+              <button id="cycle-emotion-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary shadow-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">skip_next</span>
+                <span class="font-label text-label-lg">Step Frame</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="lg:col-span-5 p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+            <header>
+              <h2 class="font-title text-title-lg text-light-on-surface">Dual-Stream Sync</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Facial expressions paired with extracted audio</p>
+            </header>
+            <div id="video-dual-stream" class="flex flex-col gap-gutter-sm"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- VIEW 5: HISTORY & REPORTS -->
+      <section id="view-history" class="view-panel hidden flex flex-col gap-gutter-lg">
+        <article class="p-gutter-lg rounded-xl studio-glass border border-light-surface-container-lowest/90 shadow-xl flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface">Analysis History &amp; Exports</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Select any two runs to compare side by side, or export reports</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <button id="export-json-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary">Export JSON</button>
+              <button id="export-csv-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-secondary">Export CSV</button>
+              <button id="export-report-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary">Print Report View</button>
+            </div>
+          </header>
+          <div class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/60">
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Compare</th>
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Session</th>
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Modalities</th>
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Fused Score</th>
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Verdict</th>
+                  <th class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="history-tbody"></tbody>
+            </table>
+          </div>
+          <div id="comparison-panel" class="hidden p-gutter-md rounded-md bg-light-surface-container-low/90 border border-light-primary/30 flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-light-on-surface">Side-by-Side Comparison</h3>
+              <button id="clear-compare-btn" type="button" class="text-label-sm font-label text-light-primary hover:underline">Clear Selection</button>
+            </div>
+            <div id="comparison-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Export Preview Modal -->
+  <div id="export-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 backdrop-blur-sm flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="export-modal-title">
+    <div class="w-full max-w-2xl rounded-xl studio-glass border border-light-surface-container-lowest shadow-xl p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 id="export-modal-title" class="font-title text-title-lg text-light-on-surface">Export Preview</h3>
+        <button id="close-export-modal" type="button" aria-label="Close export modal" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <pre id="export-modal-content" class="max-h-80 overflow-auto p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 font-mono text-mono-md text-light-on-surface whitespace-pre-wrap"></pre>
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span id="copy-feedback" class="font-label text-label-sm text-on-positive"></span>
+        <button id="copy-export-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-gradient-to-r from-light-primary-container to-light-secondary-container text-light-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+          <span class="font-label text-label-lg">Copy Output</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const safeStorage = {
+        get(key, fallback) {
+          try { const raw = window.localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch (e) { return fallback; }
+        },
+        set(key, val) { try { window.localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
+      };
+
+      const state = {
+        activeView: 'overview',
+        weights: { text: 40, voice: 30, video: 30 },
+        scores: { text: 0.68, voice: 0.18, video: 0.05 },
+        activeTimestampIdx: 2,
+        emotions: [
+          { name: 'Joy', pct: 46, grad: 'from-positive to-light-primary-container' },
+          { name: 'Trust', pct: 62, grad: 'from-light-primary to-light-secondary' },
+          { name: 'Surprise', pct: 34, grad: 'from-light-secondary-container to-light-primary' },
+          { name: 'Sadness', pct: 12, grad: 'from-neutral-sentiment to-light-outline' },
+          { name: 'Fear', pct: 9, grad: 'from-warning-amber to-light-secondary' },
+          { name: 'Anger', pct: 28, grad: 'from-negative to-warning-amber' }
+        ],
+        timeline: [
+          { time: '00:00', text: 0.42, voice: 0.35, video: 0.30, sentence: 'Starting the onboarding flow looks super clean.', emotion: 'Happy · 84%' },
+          { time: '00:08', text: 0.85, voice: 0.72, video: 0.78, sentence: 'Dashboard charts load almost instantaneously!', emotion: 'Joy · 92%' },
+          { time: '00:18', text: 0.75, voice: -0.48, video: -0.62, sentence: 'Oh, fantastic, another 45-minute CSV setup step!', emotion: 'Angry · 82% (Sarcasm)' },
+          { time: '00:28', text: -0.25, voice: -0.15, video: -0.10, sentence: 'I wish the permissions dialog explained scopes better.', emotion: 'Neutral · 68%' },
+          { time: '00:38', text: 0.62, voice: 0.46, video: 0.52, sentence: 'Once connected, the team reports are genuinely helpful.', emotion: 'Happy · 79%' }
+        ],
+        compareIds: [],
+        history: safeStorage.get('findfield_history', [
+          { id: 'FF-204', title: 'Customer Onboarding Review', modalities: 'Text + Voice + Video', score: 0.34, verdict: 'Mixed Positive (Sarcasm Flagged)', date: 'Dec 26, 2026' },
+          { id: 'FF-203', title: 'Q4 Support Escalation Call', modalities: 'Voice + Text', score: -0.58, verdict: 'Negative', date: 'Dec 25, 2026' },
+          { id: 'FF-202', title: 'Beta Launch Keynote Clip', modalities: 'Video + Voice + Text', score: 0.81, verdict: 'Strongly Positive', date: 'Dec 24, 2026' }
+        ])
+      };
+
+      function switchView(viewName) {
+        state.activeView = viewName;
+        document.querySelectorAll('.view-panel').forEach(p => p.classList.add('hidden'));
+        const target = document.getElementById('view-' + viewName);
+        if (target) target.classList.remove('hidden');
+
+        document.querySelectorAll('.nav-pill').forEach(btn => {
+          const active = btn.getAttribute('data-nav') === viewName;
+          btn.classList.toggle('bg-gradient-to-r', active);
+          btn.classList.toggle('from-light-primary-container', active);
+          btn.classList.toggle('to-light-secondary-container', active);
+          btn.classList.toggle('text-light-on-primary', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('text-light-on-surface-variant', !active);
+        });
+      }
+
+      document.querySelectorAll('.nav-pill').forEach(btn => btn.addEventListener('click', () => switchView(btn.getAttribute('data-nav'))));
+
+      function updateFusionScore() {
+        const wT = Number(document.getElementById('weight-text').value);
+        const wV = Number(document.getElementById('weight-voice').value);
+        const wF = Number(document.getElementById('weight-video').value);
+        document.getElementById('weight-text-val').textContent = wT + '%';
+        document.getElementById('weight-voice-val').textContent = wV + '%';
+        document.getElementById('weight-video-val').textContent = wF + '%';
+
+        const totalW = wT + wV + wF || 1;
+        const fused = (state.scores.text * wT + state.scores.voice * wV + state.scores.video * wF) / totalW;
+        document.getElementById('fusion-score-value').textContent = (fused >= 0 ? '+' : '') + fused.toFixed(2);
+        const normalized = Math.max(0.05, Math.min(1, (fused + 1) / 2));
+        document.getElementById('fusion-gauge-arc').setAttribute('stroke-dashoffset', (314.16 * (1 - normalized)).toFixed(1));
+
+        const badge = document.getElementById('fusion-badge');
+        if (fused >= 0.25) badge.textContent = 'Positive';
+        else if (fused <= -0.25) badge.textContent = 'Negative';
+        else badge.textContent = 'Neutral / Mixed';
+      }
+
+      ['weight-text', 'weight-voice', 'weight-video'].forEach(id => document.getElementById(id).addEventListener('input', updateFusionScore));
+
+      function renderEmotions() {
+        document.getElementById('emotion-bars').innerHTML = state.emotions.map(e => `
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface">${e.name}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">${e.pct}%</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r ${e.grad}" style="width: ${e.pct}%"></div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderTimeline() {
+        const pathsGroup = document.getElementById('timeline-paths');
+        const pointsGroup = document.getElementById('timeline-points');
+        const transcriptBox = document.getElementById('timeline-transcript');
+        const xs = [70, 230, 390, 550, 710];
+        const yFor = val => 100 - val * 68;
+        const buildPath = key => state.timeline.map((pt, i) => `${i === 0 ? 'M' : 'L'} ${xs[i]} ${yFor(pt[key]).toFixed(1)}`).join(' ');
+        const buildArea = key => `${buildPath(key)} L ${xs[xs.length - 1]} 170 L ${xs[0]} 170 Z`;
+
+        pathsGroup.innerHTML = `
+          <path d="${buildArea('text')}" fill="url(#areaBlue)" />
+          <path d="${buildArea('video')}" fill="url(#areaPurple)" />
+          <path d="${buildPath('text')}" fill="none" stroke="#004AC6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${buildPath('voice')}" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="${buildPath('video')}" fill="none" stroke="#712AE2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        `;
+
+        pointsGroup.innerHTML = state.timeline.map((pt, i) => {
+          const x = xs[i], isSelected = i === state.activeTimestampIdx;
+          return `
+            <g class="cursor-pointer" data-ts-idx="${i}">
+              <line x1="${x}" y1="22" x2="${x}" y2="180" stroke="${isSelected ? '#2563EB' : 'transparent'}" stroke-width="2" stroke-dasharray="3 3" />
+              <circle cx="${x}" cy="${yFor(pt.text)}" r="${isSelected ? 6 : 4}" fill="#004AC6" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="${x}" cy="${yFor(pt.voice)}" r="${isSelected ? 6 : 4}" fill="#10B981" stroke="#FFFFFF" stroke-width="2" />
+              <circle cx="${x}" cy="${yFor(pt.video)}" r="${isSelected ? 6 : 4}" fill="#712AE2" stroke="#FFFFFF" stroke-width="2" />
+              <text x="${x}" y="200" text-anchor="middle" fill="${isSelected ? '#004AC6' : '#434655'}" font-weight="${isSelected ? '700' : '500'}" font-size="11" font-family="Source Code Pro">${pt.time}</text>
+            </g>
+          `;
+        }).join('');
+
+        pointsGroup.querySelectorAll('[data-ts-idx]').forEach(el => el.addEventListener('click', () => { state.activeTimestampIdx = Number(el.getAttribute('data-ts-idx')); renderTimeline(); }));
+
+        transcriptBox.innerHTML = state.timeline.slice(0, 3).map((pt, i) => {
+          const active = i === state.activeTimestampIdx;
+          return `
+            <button type="button" data-ts-idx="${i}" class="text-left p-gutter-sm rounded-md border transition-colors duration-state-change ${active ? 'bg-light-surface-container-lowest border-light-primary shadow-md' : 'bg-light-surface-container-low/60 border-light-outline-variant/40 hover:bg-light-surface-container-lowest'}">
+              <div class="flex items-center justify-between gap-gutter-xs mb-1">
+                <span class="font-mono text-mono-md text-light-primary tabular-nums">${pt.time}</span>
+                <span class="font-label text-label-sm text-light-secondary">${pt.emotion}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface text-pretty">${pt.sentence}</p>
+            </button>
+          `;
+        }).join('');
+        transcriptBox.querySelectorAll('[data-ts-idx]').forEach(btn => btn.addEventListener('click', () => { state.activeTimestampIdx = Number(btn.getAttribute('data-ts-idx')); renderTimeline(); }));
+      }
+
+      document.getElementById('jump-mismatch-btn').addEventListener('click', () => {
+        state.activeTimestampIdx = 2; renderTimeline();
+        document.getElementById('timeline-svg').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+
+      function runSimulatedPipeline(label, onDone) {
+        const banner = document.getElementById('processing-banner'), bar = document.getElementById('processing-bar'), pctEl = document.getElementById('processing-pct');
+        document.getElementById('processing-label').textContent = label;
+        banner.classList.remove('hidden');
+        let pct = 10; bar.style.width = pct + '%'; pctEl.textContent = pct + '%';
+        const timer = setInterval(() => {
+          pct += 30;
+          if (pct >= 100) { clearInterval(timer); bar.style.width = '100%'; pctEl.textContent = '100%'; setTimeout(() => { banner.classList.add('hidden'); if (onDone) onDone(); }, 200); }
+          else { bar.style.width = pct + '%'; pctEl.textContent = pct + '%'; }
+        }, 140);
+      }
+
+      document.getElementById('run-demo-btn').addEventListener('click', () => runSimulatedPipeline('Running multimodal fusion...', () => { switchView('overview'); updateFusionScore(); renderEmotions(); renderTimeline(); }));
+      document.getElementById('new-analysis-btn').addEventListener('click', () => { switchView('text'); document.getElementById('text-input').focus(); });
+
+      const presets = {
+        sarcastic: { text: 'The interface looks gorgeous and loads super fast, though the pricing tier is a bit steep for solo creators. Oh, and waiting 45 minutes for CSV export was just delightful.', score: 0.14, conf: '89%', aspects: [{ name: 'UI & Speed', score: '+0.82', tone: 'positive' }, { name: 'Pricing', score: '-0.35', tone: 'negative' }, { name: 'Export Time', score: '-0.68', tone: 'negative' }] },
+        glowing: { text: 'FindField transformed our customer research workflow! Setup took under five minutes, the accuracy is remarkable, and support answered our question immediately.', score: 0.88, conf: '96%', aspects: [{ name: 'Setup Speed', score: '+0.91', tone: 'positive' }, { name: 'Accuracy', score: '+0.89', tone: 'positive' }, { name: 'Support', score: '+0.84', tone: 'positive' }] },
+        angry: { text: 'Unacceptable downtime right before our board meeting. Billing double-charged our card and the automated chat bot kept looping without helping.', score: -0.79, conf: '94%', aspects: [{ name: 'Reliability', score: '-0.88', tone: 'negative' }, { name: 'Billing', score: '-0.82', tone: 'negative' }, { name: 'Support Bot', score: '-0.67', tone: 'negative' }] }
+      };
+
+      document.querySelectorAll('.quick-preset-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-quick-preset');
+          document.getElementById('quick-text-input').value = presets[key].text;
+          document.getElementById('text-input').value = presets[key].text;
+          state.scores.text = presets[key].score;
+          updateFusionScore();
+        });
+      });
+
+      document.getElementById('quick-analyze-btn').addEventListener('click', () => {
+        runSimulatedPipeline('Scoring quick studio input...', () => {
+          document.getElementById('text-input').value = document.getElementById('quick-text-input').value;
+          analyzeTextContent();
+          switchView('text');
+        });
+      });
+
+      const posWords = ['gorgeous', 'fast', 'transformed', 'remarkable', 'immediately', 'delightful', 'clean', 'helpful'];
+      const negWords = ['steep', 'waiting', 'unacceptable', 'downtime', 'double-charged', 'looping', 'angry', 'broken'];
+
+      function analyzeTextContent(presetKey) {
+        const raw = document.getElementById('text-input').value.trim();
+        const words = raw.split(/\s+/);
+        document.getElementById('text-highlighted-output').innerHTML = words.map(w => {
+          const clean = w.toLowerCase().replace(/[^a-z-]/g, '');
+          if (posWords.includes(clean)) return `<span class="px-1 rounded bg-positive-soft text-on-positive font-medium">${w}</span>`;
+          if (negWords.includes(clean)) return `<span class="px-1 rounded bg-negative-soft text-on-negative font-medium">${w}</span>`;
+          return w;
+        }).join(' ');
+
+        const p = presetKey ? presets[presetKey] : null;
+        const posCount = words.filter(w => posWords.includes(w.toLowerCase().replace(/[^a-z-]/g, ''))).length;
+        const negCount = words.filter(w => negWords.includes(w.toLowerCase().replace(/[^a-z-]/g, ''))).length;
+        const calcScore = p ? p.score : Math.max(-1, Math.min(1, (posCount - negCount) * 0.32));
+
+        const pill = document.getElementById('text-polarity-pill');
+        pill.textContent = (calcScore >= 0 ? '+' : '') + calcScore.toFixed(2);
+        pill.className = 'px-gutter-sm py-gutter-xs rounded-full font-mono text-mono-md tabular-nums ' +
+          (calcScore >= 0.2 ? 'bg-positive-soft text-on-positive' : calcScore <= -0.2 ? 'bg-negative-soft text-on-negative' : 'bg-neutral-soft text-light-on-surface');
+        document.getElementById('text-confidence-pill').textContent = (p ? p.conf : '91%') + ' conf';
+
+        const aspects = p ? p.aspects : [{ name: 'Product UX', score: '+0.64', tone: 'positive' }, { name: 'Pricing', score: '-0.22', tone: 'negative' }, { name: 'Reliability', score: '+0.15', tone: 'neutral' }];
+        document.getElementById('aspect-grid').innerHTML = aspects.map(a => {
+          const cls = a.tone === 'positive' ? 'bg-positive-soft text-on-positive' : a.tone === 'negative' ? 'bg-negative-soft text-on-negative' : 'bg-neutral-soft text-light-on-surface';
+          return `<div class="p-gutter-sm rounded-md border border-light-outline-variant/40 bg-light-surface-container-lowest/85 flex items-center justify-between"><span class="font-label text-label-sm text-light-on-surface">${a.name}</span><span class="px-2 py-0.5 rounded-full font-mono text-label-sm tabular-nums ${cls}">${a.score}</span></div>`;
+        }).join('');
+      }
+
+      document.querySelectorAll('.preset-btn').forEach(btn => btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-preset');
+        document.getElementById('text-input').value = presets[key].text;
+        analyzeTextContent(key);
+      }));
+      document.getElementById('analyze-text-btn').addEventListener('click', () => runSimulatedPipeline('Tokenizing text...', () => analyzeTextContent()));
+
+      const waveformContainer = document.getElementById('waveform-bars');
+      waveformContainer.innerHTML = Array.from({ length: 28 }, (_, i) => `<div class="wave-bar w-1.5 rounded-full bg-gradient-to-t from-light-primary to-light-secondary transition-all duration-state-change" style="height: ${20 + Math.round(Math.sin(i * 0.6) * 28 + 24)}px"></div>`).join('');
+
+      let isRecording = false, waveInterval = null;
+      document.getElementById('record-mic-btn').addEventListener('click', () => {
+        isRecording = !isRecording;
+        document.getElementById('record-mic-label').textContent = isRecording ? 'Stop Recording' : 'Start Recording';
+        document.getElementById('mic-status').textContent = isRecording ? 'Capturing live audio prosody...' : 'Captured 12.4s audio clip · Prosody updated';
+        if (isRecording) waveInterval = setInterval(() => document.querySelectorAll('.wave-bar').forEach(b => { b.style.height = (14 + Math.floor(Math.random() * 68)) + 'px'; }), 140);
+        else clearInterval(waveInterval);
+      });
+
+      document.getElementById('voice-transcript-list').innerHTML = [
+        { ts: '00:04', tone: 'Warm · 182 Hz', text: 'Overall the workspace feels intuitive and very responsive.' },
+        { ts: '00:18', tone: 'Flat / Tense · 138 Hz', text: 'Oh, fantastic, another 45-minute setup step.' },
+        { ts: '00:36', tone: 'Energetic · 194 Hz', text: 'Once connected, the team reports are genuinely helpful.' }
+      ].map(item => `<div class="p-gutter-sm rounded-md bg-light-surface-container-lowest/85 border border-light-outline-variant/40 flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-mono text-mono-md text-light-primary tabular-nums">${item.ts}</span><span class="font-label text-label-sm px-2 py-0.5 rounded-full bg-light-surface-container text-light-secondary">${item.tone}</span></div><p class="font-body text-body-md text-light-on-surface">${item.text}</p></div>`).join('');
+
+      const bbox = document.getElementById('facial-bbox');
+      document.getElementById('bbox-toggle').addEventListener('change', e => bbox.classList.toggle('hidden', !e.target.checked));
+      const frameStates = [{ time: '00:08 / 00:45', label: 'Happy · 92%' }, { time: '00:18 / 00:45', label: 'Angry · 82%' }, { time: '00:28 / 00:45', label: 'Neutral · 68%' }, { time: '00:38 / 00:45', label: 'Surprised · 74%' }];
+      let frameIdx = 0;
+      document.getElementById('cycle-emotion-btn').addEventListener('click', () => {
+        frameIdx = (frameIdx + 1) % frameStates.length;
+        document.getElementById('video-time-display').textContent = frameStates[frameIdx].time;
+        document.getElementById('bbox-emotion-label').textContent = frameStates[frameIdx].label;
+      });
+      document.getElementById('video-dual-stream').innerHTML = state.timeline.map(pt => `<div class="p-gutter-sm rounded-md bg-light-surface-container-lowest/85 border border-light-outline-variant/40 flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-mono text-mono-md text-light-primary tabular-nums">${pt.time}</span><span class="font-label text-label-sm text-light-secondary">${pt.emotion}</span></div><p class="font-body text-body-md text-light-on-surface">${pt.sentence}</p></div>`).join('');
+
+      function renderHistory() {
+        const tbody = document.getElementById('history-tbody');
+        tbody.innerHTML = state.history.map(item => {
+          const checked = state.compareIds.includes(item.id) ? 'checked' : '';
+          const scoreCls = item.score >= 0.2 ? 'bg-positive-soft text-on-positive' : item.score <= -0.2 ? 'bg-negative-soft text-on-negative' : 'bg-neutral-soft text-light-on-surface';
+          return `<tr class="border-b border-light-outline-variant/30 hover:bg-light-surface-container-low/50"><td class="py-gutter-sm px-gutter-sm"><input type="checkbox" data-compare-id="${item.id}" ${checked} class="rounded text-light-primary" aria-label="Compare ${item.title}" /></td><td class="py-gutter-sm px-gutter-sm font-body text-body-md text-light-on-surface font-medium">${item.title}</td><td class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface-variant">${item.modalities}</td><td class="py-gutter-sm px-gutter-sm"><span class="px-2 py-0.5 rounded-full font-mono text-mono-md tabular-nums ${scoreCls}">${item.score >= 0 ? '+' : ''}${item.score.toFixed(2)}</span></td><td class="py-gutter-sm px-gutter-sm font-body text-body-md text-light-on-surface">${item.verdict}</td><td class="py-gutter-sm px-gutter-sm flex items-center gap-gutter-xs"><button type="button" data-load-id="${item.id}" class="text-label-sm font-label text-light-primary hover:underline">Open</button><button type="button" data-del-id="${item.id}" class="text-label-sm font-label text-negative hover:underline">Delete</button></td></tr>`;
+        }).join('');
+        tbody.querySelectorAll('[data-compare-id]').forEach(cb => cb.addEventListener('change', () => {
+          const id = cb.getAttribute('data-compare-id');
+          if (cb.checked) { if (state.compareIds.length >= 2) state.compareIds.shift(); state.compareIds.push(id); }
+          else state.compareIds = state.compareIds.filter(x => x !== id);
+          renderHistory(); renderComparison();
+        }));
+        tbody.querySelectorAll('[data-load-id]').forEach(btn => btn.addEventListener('click', () => switchView('overview')));
+        tbody.querySelectorAll('[data-del-id]').forEach(btn => btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-del-id');
+          state.history = state.history.filter(x => x.id !== id);
+          state.compareIds = state.compareIds.filter(x => x !== id);
+          safeStorage.set('findfield_history', state.history);
+          renderHistory(); renderComparison();
+        }));
+      }
+
+      function renderComparison() {
+        const panel = document.getElementById('comparison-panel'), grid = document.getElementById('comparison-grid');
+        if (state.compareIds.length < 2) { panel.classList.add('hidden'); return; }
+        panel.classList.remove('hidden');
+        grid.innerHTML = state.compareIds.map(id => state.history.find(h => h.id === id)).filter(Boolean).map(it => `<div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 flex flex-col gap-1"><span class="font-title text-title-md text-light-on-surface">${it.title}</span><span class="font-label text-label-sm text-light-on-surface-variant">${it.modalities} · ${it.date}</span><span class="font-mono text-headline-md text-light-primary tabular-nums mt-1">${it.score >= 0 ? '+' : ''}${it.score.toFixed(2)}</span><span class="font-body text-body-md text-light-on-surface">${it.verdict}</span></div>`).join('');
+      }
+      document.getElementById('clear-compare-btn').addEventListener('click', () => { state.compareIds = []; renderHistory(); renderComparison(); });
+
+      const exportModal = document.getElementById('export-modal'), exportContent = document.getElementById('export-modal-content'), exportTitle = document.getElementById('export-modal-title');
+      function openExport(title, content) { exportTitle.textContent = title; exportContent.textContent = content; document.getElementById('copy-feedback').textContent = ''; exportModal.classList.remove('hidden'); }
+      document.getElementById('export-json-btn').addEventListener('click', () => openExport('Export JSON', JSON.stringify({ app: 'FindField', session: 'FF-204', weights: state.weights, scores: state.scores, emotions: state.emotions, timeline: state.timeline }, null, 2)));
+      document.getElementById('export-csv-btn').addEventListener('click', () => openExport('Export CSV', ['time,text_polarity,voice_polarity,video_polarity,emotion,sentence'].concat(state.timeline.map(r => `${r.time},${r.text},${r.voice},${r.video},"${r.emotion}","${r.sentence}"`)).join('\n')));
+      document.getElementById('export-report-btn').addEventListener('click', () => openExport('Executive Print Report — FindField', `FINDFIELD MULTIMODAL SENTIMENT REPORT\nSession: Customer Onboarding Review (#FF-204)\nFused Polarity: ${document.getElementById('fusion-score-value').textContent}\n\nEXECUTIVE VERDICT:\n${document.getElementById('summary-verdict').textContent.trim()}`));
+      document.getElementById('close-export-modal').addEventListener('click', () => exportModal.classList.add('hidden'));
+      document.getElementById('copy-export-btn').addEventListener('click', () => { if (navigator.clipboard) navigator.clipboard.writeText(exportContent.textContent).catch(() => {}); document.getElementById('copy-feedback').textContent = 'Copied to clipboard'; });
+
+      updateFusionScore();
+      renderEmotions();
+      renderTimeline();
+      analyzeTextContent('sarcastic');
+      renderHistory();
+    })();
+  </script>
+
+
+</body></html>
